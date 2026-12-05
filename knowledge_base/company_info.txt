@@ -1,0 +1,15 @@
+Company Name: ABC Technologies
+
+About Us:
+ABC Technologies provides software development
+and IT consulting services.
+
+Working Hours:
+Monday to Saturday
+9:00 AM to 6:00 PM
+
+Contact:
+Email: support@example.com
+
+Location:
+India

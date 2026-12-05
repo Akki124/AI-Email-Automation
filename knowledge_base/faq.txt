@@ -1,0 +1,11 @@
+Q: What are your working hours?
+A: Monday to Saturday, 9 AM to 6 PM.
+
+Q: Do you provide website development?
+A: Yes, we develop responsive business websites.
+
+Q: Do you provide AI automation?
+A: Yes, we provide AI-based automation solutions.
+
+Q: How can I contact your company?
+A: You can contact us through support@example.com.
